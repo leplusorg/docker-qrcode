@@ -6,7 +6,7 @@ Multi-platform Docker container with utilities to process QR codes (`qrencode`..
 [![Docker Build](https://github.com/leplusorg/docker-qrcode/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-qrcode/actions?query=workflow:"Docker")
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/qrcode)](https://hub.docker.com/r/leplusorg/qrcode)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/qrcode)](https://hub.docker.com/r/leplusorg/qrcode)
-[![Docker Version](https://img.shields.io/docker/v/leplusorg/qrcode?sort=semver)](https://hub.docker.com/r/leplusorg/qrcode)
+[![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-qrcode?sort=semver)](https://hub.docker.com/r/leplusorg/qrcode)
 [![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10071/badge)](https://bestpractices.coreinfrastructure.org/projects/10071)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-qrcode/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-qrcode)
 
