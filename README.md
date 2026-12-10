@@ -3,11 +3,11 @@
 Multi-platform Docker container with utilities to process QR codes (`qrencode`...).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](qrcode/Dockerfile)
-[![Docker Build](https://github.com/leplusorg/docker-qrcode/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-qrcode/actions?query=workflow:"Docker")
+[![Docker Build](https://github.com/leplusorg/docker-qrcode/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-qrcode/actions?query=workflow:"Docker"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/qrcode)](https://hub.docker.com/r/leplusorg/qrcode)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/qrcode)](https://hub.docker.com/r/leplusorg/qrcode)
 [![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-qrcode?sort=semver)](https://hub.docker.com/r/leplusorg/qrcode)
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10071/badge)](https://bestpractices.coreinfrastructure.org/projects/10071)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/10071/badge)](https://www.bestpractices.dev/projects/10071)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-qrcode/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-qrcode)
 
 ## Example without using the filesystem
