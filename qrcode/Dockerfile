@@ -15,7 +15,7 @@ RUN apk upgrade --no-cache \
     && apk add --no-cache \
     coreutils=9.11-r0 \
     curl=8.23.0-r0 \
-    git=2.54.1-r0 \
+    git=2.56.1-r0 \
     libqrencode-tools=4.1.1-r3 \
     py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
