@@ -1,6 +1,8 @@
 # QR Code
 
-Multi-platform Docker container with utilities to process QR codes (`qrencode`...).
+Multi-platform Docker image and GitHub Action with utilities to generate QR codes (`qrencode`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/qrcode).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](qrcode/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-qrcode/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-qrcode/actions?query=workflow:"Docker"+branch:main)
