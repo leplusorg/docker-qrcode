@@ -81,7 +81,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Generate a QR code
-        uses: leplusorg/docker-qrcode@v3.25.0
+        uses: leplusorg/docker-qrcode@0dadedd56b0ce432fb6e3ab3f541473c34c5f319 # v3.25.0
         with:
           args: qrencode -o output.png 'https://example.com'
 ```
@@ -102,7 +102,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Generate a QR code
-  uses: leplusorg/docker-qrcode@v3.25.0
+  uses: leplusorg/docker-qrcode@0dadedd56b0ce432fb6e3ab3f541473c34c5f319 # v3.25.0
   with:
     network: default
     args: qrencode -o output.png 'https://example.com'
@@ -126,14 +126,15 @@ can keep the token out of reach in either of these ways:
 ### Choosing the version
 
 The action runs the `leplusorg/qrcode` image matching the release you pin it
-to: `leplusorg/docker-qrcode@v3.25.0` runs image `leplusorg/qrcode:3.25.0`.
-The action reads the version from its own code (the base image version in
+to: `leplusorg/docker-qrcode@v3.25.0` runs image `leplusorg/qrcode:3.25.0`. The
+action reads the version from its own code (the base image version in
 [`qrcode/Dockerfile`](qrcode/Dockerfile), which is also what names each
-release), so pinning to the release's full commit SHA works the same way and
-is the safest option, since a SHA cannot be moved like a tag can:
+release), so pinning to the release's full commit SHA works the same way and is
+the safest option, since a SHA cannot be moved like a tag can. That is the form
+the examples above use:
 
 ```yaml
-- uses: leplusorg/docker-qrcode@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-qrcode@0dadedd56b0ce432fb6e3ab3f541473c34c5f319 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
